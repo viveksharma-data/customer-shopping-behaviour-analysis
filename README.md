@@ -2,6 +2,8 @@
 
 An end-to-end data analytics project exploring retail purchase behavior, category revenue, discounts, subscriptions, customer loyalty, and review ratings. The project uses **SQL (MySQL)** for data auditing, cleaning, segmentation, and business analysis, and **Power BI** for an interactive dashboard.
 
+## Dashboard Preview
+
 ![Retail Customer Behavior Dashboard](images/dashboard-preview.webp)
 
 ## Project objective
